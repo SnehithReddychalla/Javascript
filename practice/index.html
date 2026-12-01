@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Selectors Demo</title>
+
+    <style>
+        /* CSS Variables */
+        :root {
+            --primary: #6c63ff;
+            --secondary: #00c9a7;
+            --spacing: 15px;
+            --font-size: 18px;
+        }
+
+        /* Basic styling */
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #e0e7ff, #d1fae5);
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: var(--primary);
+            text-shadow: 2px 2px 3px gray;
+        }
+
+        /* Attribute selector */
+        input[type="text"] {
+            padding: var(--spacing);
+            border: 2px solid var(--primary);
+            border-radius: 8px;
+        }
+
+        /* Combinator: descendant */
+        .container p {
+            color: blue;
+        }
+
+        /* Combinator: child */
+        .container > h2 {
+            color: green;
+        }
+
+        /* Combinator: adjacent sibling */
+        h2 + p {
+            background: lightyellow;
+        }
+
+        /* Combinator: general sibling */
+        h2 ~ p {
+            padding: 5px;
+        }
+
+        /* Hover */
+        button:hover {
+            background: var(--secondary);
+            color: white;
+        }
+
+        /* Focus */
+        input:focus {
+            outline: 3px solid orange;
+        }
+
+        /* Active */
+        button:active {
+            transform: scale(0.95);
+        }
+
+        /* First child */
+        li:first-child {
+            color: red;
+        }
+
+        /* Last child */
+        li:last-child {
+            color: blue;
+        }
+
+        /* Nth child */
+        li:nth-child(2) {
+            background: lightgreen;
+        }
+
+        /* Before */
+        h2::before {
+            content: "★ ";
+            color: orange;
+        }
+
+        /* After */
+        h2::after {
+            content: " ★";
+            color: orange;
+        }
+
+        /* Card design */
+        .card {
+            background: white;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px gray;
+        }
+
+        button {
+            background: var(--primary);
+            color: white;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            font-size: var(--font-size);
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Selectors Demo</h1>
+
+    <div class="card container">
+
+        <h2>CSS Selectors</h2>
+
+        <p>This paragraph demonstrates the descendant selector.</p>
+
+        <p>This paragraph demonstrates the sibling selector.</p>
+
+        <input type="text" placeholder="Enter your name">
+
+        <br><br>
+
+        <button>Click Me</button>
+
+        <h2>List Example</h2>
+
+        <ul>
+            <li>First Item</li>
+            <li>Second Item</li>
+            <li>Third Item</li>
+        </ul>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product Card</title>
+
+    <style>
+        /* Page styling */
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        /* Product card */
+        .card {
+            width: 280px;
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 5px 15px gray;
+            transition: 0.4s;
+        }
+
+        /* Card hover */
+        .card:hover {
+            transform: translateY(-10px) scale(1.03);
+            box-shadow: 0 10px 25px gray;
+            opacity: 0.95;
+        }
+
+        /* Product image */
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: contain;
+            transition: 0.4s;
+        }
+
+        /* Image hover transformations */
+        .card:hover img {
+            transform: rotate(5deg) scale(1.1);
+        }
+
+        /* Product name */
+        h2 {
+            color: #333;
+        }
+
+        /* Description */
+        p {
+            color: gray;
+        }
+
+        /* Price */
+        .price {
+            color: green;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        /* Rating */
+        .rating {
+            color: orange;
+            font-size: 20px;
+        }
+
+        /* Button */
+        button {
+            background: #007bff;
+            color: white;
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            width: 100%;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        /* Button hover */
+        button:hover {
+            background: #0056b3;
+            transform: scale(1.05) translateY(-3px);
+        }
+
+        /* Button focus */
+        button:focus {
+            outline: 3px solid orange;
+        }
+
+        /* Button active */
+        button:active {
+            transform: scale(0.95);
+        }
+
+        /* Transform examples */
+        .rotate {
+            transform: rotate(5deg);
+        }
+
+        .skew {
+            transform: skew(-5deg);
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="card">
+
+        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30f?w=500"
+             alt="Headphones">
+
+        <h2>Wireless Headphones</h2>
+
+        <p>Enjoy high-quality sound and comfortable wireless listening.</p>
+
+        <div class="rating">★★★★☆ (4.5)</div>
+
+        <p class="price">₹1,999</p>
+
+        <button>Add to Cart</button>
+
+    </div>
+
+</body>
+</html>
