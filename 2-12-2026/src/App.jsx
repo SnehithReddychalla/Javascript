@@ -1,3 +1,15 @@
+import RegistrationForm from './RegistrationForm'
+import DynamicErrors from './DynamicErrors'
+import MultipleInputs from './MultipleInputs'
+import FormValidation from './FormValidation'
+import FileInput from './fileInput'
+import Checkboxes from './CheckBoxes'
+import RadioButtons from './RadioButtons'
+import Dropdown from './Dropdown'
+import TextArea from './TextArea'
+import TextFields from './TextFields'
+import DynamicForm from './DynamicForm'
+import ControlledForm from './ControlledForm'
 import { useState } from 'react'
 import heroImg from './assets/hero.png'
 import reactLogo from './assets/react.svg'
@@ -20,6 +32,18 @@ function App() {
           <p>
             Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
           </p>
+          <ControlledForm/>
+          <DynamicForm/>
+          <TextFields/>
+          <TextArea/>
+          <Dropdown/>
+          <RadioButtons/>
+          <Checkboxes/>
+          <Checkboxes/>
+          <FormValidation/>
+          <MultipleInputs/>
+          <DynamicErrors/>
+          <RegistrationForm/>
         </div>
         <button
           type="button"
