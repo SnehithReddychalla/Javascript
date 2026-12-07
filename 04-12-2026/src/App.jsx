@@ -1,3 +1,12 @@
+import AuthExample from './AuthExample'
+import HOCExample from './User'
+import DynamicForm from './DynamicForm'
+import MapExample from './MapExample'
+import AxiosExample from './AxiosExample'
+import FetchExample from './FetchExample'
+import UseEffectExample from './UseEffectExample'
+import SwitchRendering from './SwitchRendering'
+import ConditionalRendering from './ConditionRendering'
 import { useState } from 'react'
 import heroImg from './assets/hero.png'
 import reactLogo from './assets/react.svg'
@@ -18,6 +27,15 @@ function App() {
         <div>
           <h1>Get started</h1>
           <p>
+            <ConditionalRendering/>
+            <SwitchRendering/>
+            <UseEffectExample/>
+            <FetchExample/>
+            <AxiosExample/>
+            <MapExample/>
+            <DynamicForm/>
+            <HOCExample/>
+            <AuthExample/>
             Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
           </p>
         </div>
