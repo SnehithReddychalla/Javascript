@@ -1,3 +1,17 @@
+import CustomHooks from "./CustomHooks";
+import EmployeeForm from "./EmployeeForm";
+import StudentForm from "./StudentForm";
+import Counter from "./Counter";
+import withAuth from "./withAuth";
+import withLoading from "./withLoading";
+import Employees from "./Employees";
+import Department from "./Department";
+import FragmentExample from "./FragmentExample";
+import DivExample from "./DivExample";
+import React from "react";
+import EmployeeDashboard from './EmployeeDashboard'
+import EmployeeFragment from './EmployeeFragment'
+import Employee from './Employee'
 import { useState } from 'react'
 import heroImg from './assets/hero.png'
 import reactLogo from './assets/react.svg'
@@ -18,6 +32,22 @@ function App() {
         <div>
           <h1>Get started</h1>
           <p>
+            <Employee/>
+            <EmployeeFragment/>
+            <EmployeeDashboard/>
+            <FragmentExample/>
+            <hr/>
+            <DivExample/>
+            <Employees/>
+            <Department isLoadin={true}/>
+            <withLoading isLoading={false}/>
+            <hr/>
+            <Counter/>
+            <CustomHooks/>
+            
+            
+            
+
             Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
           </p>
         </div>
