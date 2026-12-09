@@ -1,3 +1,10 @@
+import PerformanceOptimization from './PerformanceOptmization'
+import MemoizationExample from './MemorizationExample'
+import ReRenderExample from './ReRenderExample'
+import UseCallbackExample from './UseCallExample'
+import EmployeeMemo from './EmployeeMemo'
+import MemoDemo from './MemoDemo'
+import PureDemo from './PureDemo'
 import { useState } from 'react'
 import heroImg from './assets/hero.png'
 import reactLogo from './assets/react.svg'
@@ -18,6 +25,13 @@ function App() {
         <div>
           <h1>Get started</h1>
           <p>
+            <PureDemo/>
+            <MemoDemo/>
+            <EmployeeMemo/>
+            <UseCallbackExample/>
+            <ReRenderExample/>
+            <MemoizationExample/>
+            <PerformanceOptimization/>
             Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
           </p>
         </div>
