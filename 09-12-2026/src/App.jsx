@@ -1,3 +1,10 @@
+import Modal from "./Components/Modal";
+import EmployeeForm from "./Components/EmployeeForm";
+import EmployeeList from "./Components/EmployeeList";
+import DeleteConfirmation from "./Components/DeleteConfirmation";
+import EmployeeEvents from './EmployeeEvents'
+import Modal from './Modal'
+import MyPortal from './MyPortal'
 import { useState } from 'react'
 import heroImg from './assets/hero.png'
 import reactLogo from './assets/react.svg'
@@ -16,8 +23,11 @@ function App() {
           <img src={viteLogo} className="vite" alt="Vite logo" />
         </div>
         <div>
-          <h1>Get started</h1>
+          <h1>Employee Dashboard</h1>
           <p>
+            <MyPortal/>
+            <Modal/>
+            <EmployeeEvents/>
             Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
           </p>
         </div>
