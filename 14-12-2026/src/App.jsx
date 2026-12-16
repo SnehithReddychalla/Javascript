@@ -1,3 +1,12 @@
+import LazyExample from './LazyExample'
+import LazyLoading from './LazyLoading'
+import FunctionDestructuring from './FunctionDestructuring'
+import PropsState from './PropsState'
+import Destructuring from './Destructuring'
+import NestedLists from './NestedLists'
+import DepartmentList from './DepartmentList'
+import StudentList from './StudentList'
+import EmployeeList from './EmployeeList'
 import { useState } from 'react'
 import heroImg from './assets/hero.png'
 import reactLogo from './assets/react.svg'
@@ -18,6 +27,14 @@ function App() {
         <div>
           <h1>Get started</h1>
           <p>
+            <EmployeeList/>
+            <StudentList/>
+            <DepartmentList/>
+            <NestedLists/>
+            <Destructuring/>
+            <PropsState/>
+            <FunctionDestructuring/>
+            <LazyExample/>
             Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
           </p>
         </div>
