@@ -1,3 +1,13 @@
+import EmployeeManagement from "./EmployeeManagement"
+import KeysExample from "./Components/KeysExample"
+import ListRendering from "./Components/ListRendering"
+import DynamicEmployeeList from "./Components/DynamicRenderingList"
+import EmployeeDashboard from "./Components/EmployeeDashboard"
+import Employee from "./Components/Employee"
+import Counter from "./Components/Counter"
+import EmployeeCard from "./Components/EmployeeCard"
+import EmployeeDetails from "./EmployeeDetails"
+import Header from "./Components/Header"
 import { useState } from 'react'
 import heroImg from './assets/hero.png'
 import reactLogo from './assets/react.svg'
@@ -16,7 +26,30 @@ function App() {
           <img src={viteLogo} className="vite" alt="Vite logo" />
         </div>
         <div>
-          <h1>Get started</h1>
+          <Header/>
+          <EmployeeDetails/>
+          <EmployeeCard
+          name="Rahul"
+          role="Frontend Developer"
+          salary={35000}
+          />
+          <EmployeeCard
+          name="Priya"
+          role="Backend Developer"
+          salary={45000}
+          />
+          <Counter/>
+          <Employee
+          name="Kiran"
+          role="Frontend Developer"
+          />
+          <EmployeeDashboard/>
+
+          <h1>Dashboard Home</h1>
+          <DynamicEmployeeList/>
+          <ListRendering/>
+          <KeysExample/>
+          <EmployeeManagement/>
           <p>
             Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
           </p>
